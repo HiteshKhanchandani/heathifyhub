@@ -1,0 +1,23 @@
+/* style.css (For the index page only) */
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+                url('images/fitness-combo.png') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+.motivation {
+    padding: 60px;
+    max-width: 800px;
+    margin: 100px auto;
+    font-size: 1.5rem;
+    background-color: rgba(0,0,0,0.1);
+    border-radius: 20px;
+    animation: fadeIn 3s ease-in;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}

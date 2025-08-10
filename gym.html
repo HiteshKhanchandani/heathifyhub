@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gym Exercises</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="global.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Add a proper top padding to the body to account for the fixed header */
+        body {
+            padding-top: 88px; /* Adjusted padding to ensure content is visible below the header */
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                        url('images/bg-gym.png') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 3.5rem;
+            color: #00ff99;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+            font-weight: 700;
+        }
+
+        .equipment-container {
+            display: flex;
+            flex-wrap: wrap; /* Ensure cards wrap on smaller screens */
+            gap: 10px;
+            justify-content: center;
+            perspective: 1200px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            width: 300px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+            
+            opacity: 0;
+            transform: translateY(50px);
+            transform-style: preserve-3d;
+            transition: all 0.8s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px) rotateY(5deg) translateZ(50px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            margin: 15px 0 10px;
+            color: #00e6e6;
+            font-weight: 700;
+        }
+
+        .card ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        
+        .card li {
+            margin-bottom: 10px;
+            padding: 8px 10px;
+            border-radius: 8px;
+            background-color: rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .card li:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            z-index: 1;
+            position: relative;
+        }
+        
+        .card li:last-child {
+            margin-bottom: 0;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            margin-top: 10px;
+        }
+
+        .animate {
+            opacity: 1 !important;
+            transform: translateY(0);
+        }
+        
+        @media (max-width: 768px) {
+            .card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 10px 20px rgba(0,0,0,0.7);
+            }
+        }
+
+        /* Styles for the fixed header from global.css */
+        .nav-button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            background: #28a745;
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .nav-button:hover {
+            background: #0bbbda;
+        }
+    </style>
+</head>
+<body>
+    <header class="fixed top-0 left-0 w-full z-50 bg-gray-900 bg-opacity-70 backdrop-blur-md shadow-lg p-4">
+        <nav class="flex justify-center gap-4">
+            <a href="index.html" class="nav-button">Home</a>
+            <a href="gym.html" class="nav-button">Gym</a>
+            <a href="yoga.html" class="nav-button">Yoga</a>
+            <a href="meditation.html" class="nav-button">Meditation</a>
+            <a href="calorie.html" class="nav-button">Calorie Counter</a>
+        </nav>
+    </header>
+    <h1>Top 5 Home & Gym Friendly Equipment</h1>
+    <div class="equipment-container">
+        <div class="card">
+            <img src="images/dumbbells.jpeg" alt="Dumbbells">
+            <h2>Dumbbells</h2>
+            <ul>
+                <li>Bicep Curls – 3 sets of 12 reps<br><small>Stand straight and curl dumbbells toward your shoulders. Keep elbows steady.</small></li>
+                <li>Shoulder Press – 3 sets of 10 reps<br><small>Push dumbbells overhead from shoulder level. Maintain a straight back.</small></li>
+                <li>Chest Press – 3 sets of 12 reps<br><small>Lie on a bench, press dumbbells upward and bring down slowly.</small></li>
+                <li>Lunges – 3 sets of 10 reps each leg<br><small>Hold dumbbells and take a step forward, lowering your body into a lunge.</small></li>
+                <li>Tricep Kickbacks – 3 sets of 15 reps<br><small>Bend forward, extend arms back while holding dumbbells.</small></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <img src="images/resistance-band.jpeg" alt="Resistance Bands">
+            <h2>Resistance Bands</h2>
+            <ul>
+                <li>Band Rows – 3 sets of 12 reps<br><small>Anchor band and pull toward your body. Keep elbows close.</small></li>
+                <li>Squats – 3 sets of 15 reps<br><small>Stand on band and squat while holding band ends.</small></li>
+                <li>Lateral Walk – 3 sets of 10 reps each side<br><small>Wrap band around legs and step sideways.</small></li>
+                <li>Glute Bridge – 3 sets of 12 reps<br><small>Place band above knees and raise hips while lying on back.</small></li>
+                <li>Triceps Extension – 3 sets of 12 reps<br><small>Hold band overhead, stretch it behind your head using one arm.</small></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <img src="images/yoga-mat.jpeg" alt="Yoga Mat">
+            <h2>Yoga Mat</h2>
+            <ul>
+                <li>Plank – 3 sets of 30 secs<br><small>Keep body straight on elbows and toes. Engage your core.</small></li>
+                <li>Crunches – 3 sets of 20 reps<br><small>Lie on back and lift shoulders up using abdominal muscles.</small></li>
+                <li>Leg Raises – 3 sets of 15 reps<br><small>Raise legs upward without bending knees while lying down.</small></li>
+                <li>Push-ups – 3 sets of 10 reps<br><small>Lower body toward mat and push back up. Keep straight line.</small></li>
+                <li>Bird Dog – 3 sets of 10 reps each side<br><small>On all fours, extend one arm and opposite leg.</small></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <img src="images/skipping-rope.jpeg" alt="Skipping Rope">
+            <h2>Skipping Rope</h2>
+            <ul>
+                <li>Basic Jumps – 3 sets of 1 minute<br><small>Jump with both feet using a smooth wrist motion.</small></li>
+                <li>High Knees – 3 sets of 30 secs<br><small>Jump while lifting knees high and fast.</small></li>
+                <li>Double Unders – 3 sets of 15 reps<br><small>Rope passes under feet twice in one jump. Requires speed.</small></li>
+                <li>Side Swings – 3 sets of 20 reps<br><small>Swing rope to sides, then jump alternately.</small></li>
+                <li>Criss Cross – 3 sets of 10 reps<br><small>Cross arms while jumping the rope. Improves coordination.</small></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <img src="images/stability-ball.jpeg" alt="Stability Ball">
+            <h2>Stability Ball</h2>
+            <ul>
+                <li>Ball Squats – 3 sets of 15 reps<br><small>Place ball behind back and squat while pressing it to a wall.</small></li>
+                <li>Hamstring Curls – 3 sets of 12 reps<br><small>Lie down and roll ball using your feet.</small></li>
+                <li>Wall Sits – 3 sets of 30 secs<br><small>Hold sitting position with ball behind back for support.</small></li>
+                <li>V-Passes – 3 sets of 15 reps<br><small>Pass ball between hands and legs while lying down.</small></li>
+                <li>Push-ups – 3 sets of 10 reps<br><small>Place feet on ball and perform push-ups for balance challenge.</small></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        const cards = document.querySelectorAll('.card');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.2
+        });
+
+        cards.forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>

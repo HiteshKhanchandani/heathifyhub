@@ -1,0 +1,21 @@
+{
+  "activities": [
+    {
+      "name": "Mindfulness Meditation",
+      "how": "Focus on breathing and present moment.",
+      "benefits": "Reduces stress and improves focus.",
+      "time": "Morning or before sleep"
+    },
+    {
+      "name": "Chanting Meditation",
+      "how": "Chant 'Om' or mantras with focus.",
+      "benefits": "Calms nervous system and boosts positivity.",
+      "time": "Evening or during stress"
+    }
+  ],
+  "places": [
+    "Vipassana Centre, Jaipur",
+    "Sahaja Yoga Centers",
+    "Headspace (App)"
+  ]
+}

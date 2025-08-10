@@ -1,0 +1,66 @@
+{
+  "activities": [
+    {
+      "name": "Dumbbell Bicep Curl",
+      "how": "Stand upright with a dumbbell in each hand, curl the weights while keeping your elbows close to your torso.",
+      "benefits": "Strengthens biceps, improves arm definition.",
+      "time": "Morning or evening post warm-up",
+      "equipment": "Dumbbell",
+      "reps": "3 sets of 10-12 reps"
+    },
+    {
+      "name": "Barbell Squat",
+      "how": "Position barbell on shoulders, squat down keeping your back straight and knees behind toes.",
+      "benefits": "Builds lower body strength, targets quads and glutes.",
+      "time": "Afternoon or after warm-up",
+      "equipment": "Barbell",
+      "reps": "4 sets of 8-10 reps"
+    },
+    {
+      "name": "Disk Overhead Press",
+      "how": "Hold a weighted disk with both hands at chest level, press it overhead and return slowly.",
+      "benefits": "Strengthens shoulders and upper back.",
+      "time": "Morning or early evening",
+      "equipment": "Disk Plate",
+      "reps": "3 sets of 12 reps"
+    },
+    {
+      "name": "Cable Row",
+      "how": "Sit on the cable row machine, pull the handle towards your abdomen while keeping your back straight.",
+      "benefits": "Targets mid-back muscles, improves posture.",
+      "time": "Evening or gym session time",
+      "equipment": "Cable Machine",
+      "reps": "4 sets of 10-12 reps"
+    },
+    {
+      "name": "Kettlebell Swing",
+      "how": "Swing the kettlebell from between your legs to shoulder level using hip thrusts.",
+      "benefits": "Improves cardiovascular fitness, strengthens glutes and hamstrings.",
+      "time": "Morning or as cardio finisher",
+      "equipment": "Kettlebell",
+      "reps": "3 sets of 15-20 swings"
+    }
+  ],
+  "places": [
+    "Gold's Gym, Mumbai",
+    "Anytime Fitness, Delhi",
+    "Cult.Fit Studios"
+  ],
+  "nutrition": {
+    "what_to_eat": [
+      "Protein-rich foods: eggs, chicken, tofu, protein shakes",
+      "Complex carbs: oats, brown rice, sweet potatoes",
+      "Healthy fats: nuts, olive oil, avocado"
+    ],
+    "what_not_to_eat": [
+      "Sugary drinks and snacks",
+      "Deep-fried and fast food",
+      "Refined carbs like white bread and pastries"
+    ],
+    "best_times": [
+      "Pre-workout: banana or oats 30 mins before gym",
+      "Post-workout: protein shake + complex carbs within 30 mins",
+      "Hydrate throughout the day"
+    ]
+  }
+}

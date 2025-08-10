@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meditation</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* NEW: Flowing gradient background for a more serene feel */
+    body {
+      font-family: 'Lato', sans-serif;
+      color: #333;
+      background: linear-gradient(-45deg, #dbe6f6, #c2e9fb, #e0f7fa, #f6f1e5);
+      background-size: 400% 400%;
+      animation: gradientFlow 20s ease infinite;
+    }
+
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 10px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color: #4b6a66;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #555;
+      font-weight: 400;
+    }
+
+    .meditation-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: 0 auto 80px;
+      perspective: 1000px;
+    }
+
+    .meditation-card {
+      background: rgba(255, 255, 255, 0.6);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      transition: all 0.4s ease;
+      backdrop-filter: blur(5px);
+      position: relative;
+    }
+
+    .meditation-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+      z-index: 10;
+    }
+
+    .meditation-card img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      transition: transform 0.4s ease;
+      transform-style: preserve-3d;
+    }
+
+    .meditation-card:hover img {
+      transform: translateZ(20px) scale(1.05);
+    }
+
+    .meditation-card h2 {
+      color: #5a7d76;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .meditation-card p {
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+      line-height: 1.4;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+   <header class="fixed top-0 left-0 w-full z-50 bg-gray-900 bg-opacity-70 backdrop-blur-md shadow-lg p-4">
+        <nav class="flex justify-center gap-4">
+            <a href="index.html" class="nav-button">Home</a>
+            <a href="gym.html" class="nav-button">Gym</a>
+            <a href="yoga.html" class="nav-button">Yoga</a>
+            <a href="meditation.html" class="nav-button">Meditation</a>
+            <a href="calorie.html" class="nav-button">Calorie Counter</a>
+        </nav>
+    </header>
+  <header>
+    <h1>Meditation for a Peaceful Mind</h1>
+    <p>Find your inner calm with these simple exercises.</p>
+  </header>
+
+  <div class="meditation-container">
+    <div class="meditation-card" data-aos="fade-up">
+      <img src="images/meditation1.jpeg" alt="Serene landscape with soft light">
+      <h2>Mindful Breathing Meditation</h2>
+      <p><strong>How:</strong> Find a comfortable position. Close your eyes and focus on your breath. Notice the sensation of each inhale and exhale without trying to change anything. If your mind wanders, gently guide your focus back to your breath.</p>
+      <p><strong>Benefits:</strong> Reduces stress, improves focus, and promotes a sense of inner peace.</p>
+    </div>
+
+    <div class="meditation-card" data-aos="fade-up">
+      <img src="images/meditation2.jpeg" alt="Smooth stone with gentle ripples">
+      <h2>Body Scan Meditation</h2>
+      <p><strong>How:</strong> Lie down comfortably or sit in a chair. Bring your awareness to your body, starting with your toes. Slowly and mindfully, move your focus up through your feet, legs, torso, and head, noticing any sensations without judgment. </p>
+      <p><strong>Benefits:</strong> Increases body awareness, helps release physical tension, and calms the nervous system.</p>
+    </div>
+
+    <div class="meditation-card" data-aos="fade-up">
+      <img src="images/meditation5.jpeg" alt="Radiating gentle light">
+      <h2>Loving-Kindness Meditation</h2>
+      <p><strong>How:</strong> Begin with a few deep breaths. Silently repeat phrases of kindness and love towards yourself, then gradually extend those feelings to loved ones, and eventually to all beings. Example phrases: "May I be happy. May I be healthy. May I be at peace."</p>
+      <p><strong>Benefits:</strong> Cultivates compassion, reduces self-criticism, and improves emotional well-being.</p>
+    </div>
+
+    <div class="meditation-card" data-aos="fade-up">
+      <img src="images/meditaion4.jpeg" alt="Tranquil garden path">
+      <h2>Walking Meditation</h2>
+      <p><strong>How:</strong> Choose a quiet path. Walk at a slow, deliberate pace. Focus your attention on the physical sensation of walking—the lifting of a foot, the movement forward, the placement of the foot on the ground. Be present with each step.</p>
+      <p><strong>Benefits:</strong> Grounds you in the present moment, sharpens awareness, and combines physical activity with mindfulness.</p>
+    </div>
+
+    <div class="meditation-card" data-aos="fade-up">
+      <img src="images/meditation3.jpeg" alt="Abstract visualization of a calm mind">
+      <h2>Visualization Meditation</h2>
+      <p><strong>How:</strong> Close your eyes and imagine a peaceful place. It could be a beach, a forest, or a calm room. Engage all your senses—what do you see, hear, feel, and smell? Allow yourself to fully experience this imagined place of calm.</p>
+      <p><strong>Benefits:</strong> Promotes relaxation, helps manage anxiety, and can be used to prepare for challenging situations.</p>
+    </div>
+  </div>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: false
+    });
+  </script>
+</body>
+</html>

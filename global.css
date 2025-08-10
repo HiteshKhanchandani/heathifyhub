@@ -1,0 +1,68 @@
+/* global.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  color: #333;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.nav-button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s;
+  display: inline-block; /* Treat a-tag like a block-level button */
+}
+
+.nav-button:hover {
+  background: #0bbbda;
+}
+
+/* Consistent Back Button Style */
+.back-btn {
+  display: block;
+  width: fit-content;
+  margin: 50px auto 0;
+  padding: 10px 20px;
+  background: #00cc99;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: #009977;
+}
+
+/* Blinking cursor for the typing effect */
+#typing-text::after {
+  content: '|';
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  from, to { opacity: 1; }
+  50% { opacity: 0; }
+}

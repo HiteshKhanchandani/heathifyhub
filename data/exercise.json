@@ -1,0 +1,21 @@
+{
+  "activities": [
+    {
+      "name": "Jumping Jacks",
+      "how": "Jump with arms and legs stretched out.",
+      "benefits": "Cardio boost and warm-up.",
+      "time": "Before workout"
+    },
+    {
+      "name": "Plank",
+      "how": "Hold body straight on forearms and toes.",
+      "benefits": "Strengthens core and endurance.",
+      "time": "Post warm-up or end of workout"
+    }
+  ],
+  "places": [
+    "Open Parks with Tracks",
+    "YouTube: Chloe Ting Workouts",
+    "Home Workouts App"
+  ]
+}
